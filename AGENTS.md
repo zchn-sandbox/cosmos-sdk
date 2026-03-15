@@ -22,7 +22,8 @@ This file provides guidance for automated agents contributing to this repository
 ## Documentation
 
 - **API & tutorials:** https://docs.cosmos.network/
-- **Architecture:** `docs/architecture/` — follow existing patterns when adding features
+- **Design decisions:** Design decisions are documented in `DESIGN.md` files co-located with the relevant code. Update the appropriate `DESIGN.md` in the same PR as your code change.
+- **Archived ADRs/RFCs:** `docs/archive/` — historical Architecture Decision Records and RFCs, preserved for reference only. ADRs and RFCs are retired as a concept; use `DESIGN.md` for new design documentation.
 - **Module overview:** `x/README.md` — lists all modules and their purposes
 
 ## Scope
