@@ -1,0 +1,17 @@
+module: x/epochs
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/epochs
+store_prefix: "epochs"
+proto_package: "cosmos.epochs.v1"
+depends_on: []
+provides:
+  - Named epoch tracking (day, week, hour, etc.)
+  - Epoch start/end hooks for other modules
+  - Block-height-based epoch advancement
+key_types:
+  - EpochInfo
+  - Keeper
+  - EpochsHooks
+maintainers:
+  - Cosmos SDK team
+status: stable

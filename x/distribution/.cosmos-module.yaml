@@ -1,0 +1,22 @@
+module: x/distribution
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/distribution
+store_prefix: "distribution"
+proto_package: "cosmos.distribution.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+  - x/staking
+provides:
+  - Staking reward distribution
+  - Community pool management
+  - Validator commission tracking
+  - Delegator reward withdrawal
+key_types:
+  - MsgWithdrawDelegatorReward
+  - MsgWithdrawValidatorCommission
+  - MsgFundCommunityPool
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

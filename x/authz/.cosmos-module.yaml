@@ -1,0 +1,24 @@
+module: x/authz
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/authz
+store_prefix: "authz"
+proto_package: "cosmos.authz.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+provides:
+  - Generic message authorization (grants)
+  - SendAuthorization for bank sends
+  - StakeAuthorization for staking messages
+  - GenericAuthorization for arbitrary messages
+  - Expiration-based grant management
+key_types:
+  - MsgGrant
+  - MsgRevoke
+  - MsgExec
+  - GenericAuthorization
+  - SendAuthorization
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

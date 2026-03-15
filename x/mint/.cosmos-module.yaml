@@ -1,0 +1,20 @@
+module: x/mint
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/mint
+store_prefix: "mint"
+proto_package: "cosmos.mint.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+  - x/staking
+provides:
+  - Block-by-block token minting (inflation)
+  - Annual provision calculation
+  - Inflation rate adjustment based on bonded ratio
+key_types:
+  - Minter
+  - Params
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

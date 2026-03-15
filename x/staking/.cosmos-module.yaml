@@ -1,0 +1,26 @@
+module: x/staking
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/staking
+store_prefix: "staking"
+proto_package: "cosmos.staking.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+  - x/consensus
+provides:
+  - Validator set management
+  - Delegation and undelegation
+  - Redelegation
+  - Bonded/unbonding/unbonded validator lifecycle
+  - Voting power calculation
+  - Slashing hooks
+key_types:
+  - MsgDelegate
+  - MsgUndelegate
+  - MsgBeginRedelegate
+  - Validator
+  - Delegation
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

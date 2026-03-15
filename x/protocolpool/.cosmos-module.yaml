@@ -1,0 +1,22 @@
+module: x/protocolpool
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/protocolpool
+store_prefix: "protocolpool"
+proto_package: "cosmos.protocolpool.v1"
+depends_on:
+  - x/auth
+  - x/bank
+  - x/distribution
+provides:
+  - Community pool fund management
+  - Budget proposals and streaming payments
+  - Protocol-level fund allocation
+  - Continuous fund streams to recipients
+key_types:
+  - MsgFundCommunityPool
+  - MsgSubmitBudgetProposal
+  - MsgCreateContinuousFund
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

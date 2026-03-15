@@ -1,0 +1,23 @@
+module: x/bank
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/bank
+store_prefix: "bank"
+proto_package: "cosmos.bank.v1beta1"
+depends_on:
+  - x/auth
+provides:
+  - Token minting and burning
+  - Balance queries
+  - Send/receive tokens
+  - Supply tracking
+  - Denomination metadata
+  - Send restrictions (pluggable)
+key_types:
+  - MsgSend
+  - MsgMultiSend
+  - Keeper
+  - BaseKeeper
+  - SendRestrictionFn
+maintainers:
+  - Cosmos SDK team
+status: stable

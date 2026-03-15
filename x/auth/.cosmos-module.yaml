@@ -1,0 +1,21 @@
+module: x/auth
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/auth
+store_prefix: "acc"
+proto_package: "cosmos.auth.v1beta1"
+depends_on: []
+provides:
+  - Account management (BaseAccount, ModuleAccount)
+  - Vesting account types (ContinuousVesting, DelayedVesting, PeriodicVesting)
+  - AnteHandler chain for transaction validation
+  - Transaction fee collection and burning
+  - Account sequence and number management
+key_types:
+  - BaseAccount
+  - ModuleAccount
+  - AccountKeeper
+  - AnteHandler
+  - TxDecoder
+maintainers:
+  - Cosmos SDK team
+status: stable
