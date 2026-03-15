@@ -1,0 +1,21 @@
+module: x/slashing
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/slashing
+store_prefix: "slashing"
+proto_package: "cosmos.slashing.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+  - x/staking
+provides:
+  - Validator signing info tracking
+  - Double-sign slashing (tombstoning)
+  - Downtime slashing
+  - Unjail functionality
+key_types:
+  - MsgUnjail
+  - ValidatorSigningInfo
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

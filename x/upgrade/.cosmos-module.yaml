@@ -1,0 +1,20 @@
+module: x/upgrade
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/upgrade
+store_prefix: "upgrade"
+proto_package: "cosmos.upgrade.v1beta1"
+depends_on:
+  - x/gov
+provides:
+  - On-chain upgrade scheduling
+  - Binary upgrade coordination via cosmovisor
+  - Pre-upgrade handler hooks
+  - Upgrade plan management
+key_types:
+  - MsgSoftwareUpgrade
+  - MsgCancelUpgrade
+  - Plan
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

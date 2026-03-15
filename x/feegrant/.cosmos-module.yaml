@@ -1,0 +1,22 @@
+module: x/feegrant
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/feegrant
+store_prefix: "feegrant"
+proto_package: "cosmos.feegrant.v1beta1"
+depends_on:
+  - x/auth
+  - x/bank
+provides:
+  - Fee allowances (granter pays fees for grantee)
+  - BasicAllowance (flat spend limit)
+  - PeriodicAllowance (recurring spend limit)
+  - AllowedMsgAllowance (restrict to specific message types)
+key_types:
+  - MsgGrantAllowance
+  - MsgRevokeAllowance
+  - BasicAllowance
+  - PeriodicAllowance
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable

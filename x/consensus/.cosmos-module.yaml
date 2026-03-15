@@ -1,0 +1,19 @@
+module: x/consensus
+repo: cosmos/cosmos-sdk
+go_package: cosmossdk.io/x/consensus
+store_prefix: "consensus"
+proto_package: "cosmos.consensus.v1"
+depends_on: []
+provides:
+  - CometBFT consensus parameter management
+  - Block size limits
+  - Evidence parameters
+  - Validator update parameters
+  - ABCI params (vote extensions)
+key_types:
+  - MsgUpdateParams
+  - Params
+  - Keeper
+maintainers:
+  - Cosmos SDK team
+status: stable
